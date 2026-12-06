@@ -1,0 +1,16 @@
+# Robots.txt for Sally Louie Photography
+# Mazabuka, Southern Province, Zambia
+
+User-agent: *
+Allow: /
+Disallow: /api/admin/
+
+# Search Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# XML Sitemap
+Sitemap: https://sallylouiephotography.com/sitemap.xml

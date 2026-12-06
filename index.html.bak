@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary SEO Title & Meta Description -->
+    <title>Sally Louie Photography | Wedding, Portrait & Event Photography in Mazabuka, Zambia</title>
+    <meta name="description" content="Premier wedding, portrait, and event photography and cinematic videography studio in Mazabuka, Southern Province, Zambia. Founded by Salifyanji Muntali and Director Zee with 2026 pricing & portfolio." />
+    
+    <!-- Keyword Optimization for Mazabuka & Zambia -->
+    <meta name="keywords" content="Sally Louie Photography, wedding photographer Mazabuka, Zambia wedding photography, portrait photography Mazabuka, videography Zambia, traditional ceremony photography Zambia, kitchen party photography Zambia, event photographer Mazabuka, Southern Province photography studio, Director Zee, Salifyanji Muntali, commercial videography Zambia, corporate event photography Zambia, lobola ceremony photographer, Zambian wedding packages 2026, studio portraits Mazabuka" />
+    
+    <!-- Authorship & Brand Ownership -->
+    <meta name="author" content="Sally Louie Photography - Salifyanji Muntali & Chongo Guevara Zimba (Director Zee)" />
+    <meta name="publisher" content="Sally Louie Photography" />
+    <meta name="application-name" content="Sally Louie Photography" />
+    <meta name="apple-mobile-web-app-title" content="Sally Louie Photography" />
+    <meta name="theme-color" content="#0a0a0a" />
+
+    <!-- Search Engine Indexing Directives -->
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
+    <!-- Geotargeting & Local SEO for Mazabuka, Southern Province, Zambia -->
+    <meta name="geo.region" content="ZM-07" />
+    <meta name="geo.placename" content="Mazabuka, Southern Province, Zambia" />
+    <meta name="geo.position" content="-15.8560;27.7480" />
+    <meta name="ICBM" content="-15.8560, 27.7480" />
+
+    <!-- Open Graph Protocol (Facebook, WhatsApp, LinkedIn, Discord) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sally Louie Photography" />
+    <meta property="og:title" content="Sally Louie Photography | Wedding, Portrait & Event Photography in Mazabuka, Zambia" />
+    <meta property="og:description" content="Premier wedding, portrait, and event photography and cinematic videography studio in Mazabuka, Southern Province, Zambia. Founded by Salifyanji Muntali and Director Zee with 2026 pricing & portfolio." />
+    <meta property="og:image" content="/official-logo.jpg" />
+    <meta property="og:image:secure_url" content="/official-logo.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sally Louie Photography - Wedding, Portrait & Event Photography in Mazabuka, Zambia" />
+    <meta property="og:locale" content="en_ZM" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter Card Tags (X) -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@sallylouiephotography" />
+    <meta name="twitter:creator" content="@sallylouiephotography" />
+    <meta name="twitter:title" content="Sally Louie Photography | Wedding, Portrait & Event Photography in Mazabuka, Zambia" />
+    <meta name="twitter:description" content="Premier wedding, portrait, and event photography and cinematic videography studio in Mazabuka, Southern Province, Zambia. Founded by Salifyanji Muntali and Director Zee with 2026 pricing & portfolio." />
+    <meta name="twitter:image" content="/official-logo.jpg" />
+    <meta name="twitter:image:alt" content="Sally Louie Photography Official Logo - Mazabuka, Zambia" />
+
+    <!-- Favicons & Icons -->
+    <link rel="icon" type="image/jpeg" href="/official-logo.jpg" />
+    <link rel="apple-touch-icon" href="/official-logo.jpg" />
+
+    <!-- Preconnect for Performance & Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Schema.org JSON-LD Local Business & Photography Studio Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": ["LocalBusiness", "ProfessionalService", "PhotographyBusiness"],
+          "@id": "https://sallylouiephotography.com/#organization",
+          "name": "Sally Louie Photography",
+          "alternateName": "Sally Louie Photography & Cinematic Videography",
+          "url": "https://sallylouiephotography.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://sallylouiephotography.com/official-logo.jpg",
+            "caption": "Sally Louie Photography Official Logo"
+          },
+          "image": [
+            "https://sallylouiephotography.com/official-logo.jpg",
+            "https://sallylouiephotography.com/uploads/photo_port-wedding-1.jpg",
+            "https://sallylouiephotography.com/uploads/photo_port-trad-1.jpg",
+            "https://sallylouiephotography.com/uploads/photo_port-portraits-executive.jpg"
+          ],
+          "description": "Premier photography and cinematic videography studio based in Mazabuka, Southern Province, Zambia. Specializing in documentary wedding photography, traditional ceremonies, kitchen parties, studio & executive portraits, corporate summits, and commercial 4K videography across all 10 Zambian provinces.",
+          "telephone": ["+260776839500", "+260770559279"],
+          "email": "sallylouimuntali@gmail.com",
+          "priceRange": "ZMW 150 - ZMW 5000",
+          "currenciesAccepted": "ZMW",
+          "paymentAccepted": "Cash, Airtel Money, MTN Mobile Money, Bank Transfer",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mazabuka",
+            "addressRegion": "Southern Province",
+            "addressCountry": "ZM"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -15.8560,
+            "longitude": 27.7480
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+              "opens": "08:00",
+              "closes": "19:00"
+            }
+          ],
+          "founders": [
+            {
+              "@type": "Person",
+              "name": "Salifyanji Muntali",
+              "jobTitle": "CEO & Lead Director",
+              "description": "Founder with 6 years experience capturing weddings, traditional ceremonies, and portraits across Zambia."
+            },
+            {
+              "@type": "Person",
+              "name": "Chongo Guevara Zimba",
+              "alternateName": "Director Zee",
+              "jobTitle": "Creative Director",
+              "description": "Creative director overseeing cinematic videography, lighting design, and creative visual storytelling."
+            }
+          ],
+          "areaServed": [
+            { "@type": "City", "name": "Mazabuka" },
+            { "@type": "AdministrativeArea", "name": "Southern Province, Zambia" },
+            { "@type": "City", "name": "Monze" },
+            { "@type": "City", "name": "Choma" },
+            { "@type": "City", "name": "Livingstone" },
+            { "@type": "City", "name": "Lusaka" },
+            { "@type": "Country", "name": "Zambia" }
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "2026 Photography & Videography Packages in Mazabuka, Zambia",
+            "itemListElement": [
+              {
+                "@type": "OfferCatalog",
+                "name": "Wedding Photography",
+                "itemListElement": [
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Wedding Photography - Photos Only",
+                      "description": "Full day coverage from prep to reception with high-resolution digital retouching and private web gallery."
+                    },
+                    "price": "4000",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Wedding Photography & Video - Complete Package",
+                      "description": "Full day dual-team photo & video coverage, 3-5 min cinematic highlight reel, drone footage, and custom USB drive."
+                    },
+                    "price": "5000",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Wedding Kitchen Party Coverage",
+                      "description": "Complete Zambian cultural ritual documentation, blessings, gifting, and bridal portraits."
+                    },
+                    "price": "3500",
+                    "priceCurrency": "ZMW"
+                  }
+                ]
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Traditional Ceremonies",
+                "itemListElement": [
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Traditional Ceremony & Lobola Photography",
+                      "description": "Dignified cultural coverage honoring Zambian customs, family blessings, and vibrant Chitenge attire."
+                    },
+                    "price": "3500",
+                    "priceCurrency": "ZMW"
+                  }
+                ]
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Portrait & Studio Photography",
+                "itemListElement": [
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Standard Studio Portrait Session",
+                      "description": "5 retouched photos, 1 outfit, 1 background setting with professional studio lighting."
+                    },
+                    "price": "250",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Executive & Fashion Portrait Session",
+                      "description": "8 high-end retouched portraits, 2 distinct wardrobe looks, 2 creative backdrops."
+                    },
+                    "price": "400",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Louie Signature Portrait Package",
+                      "description": "15 magazine-grade retouched photos, 4 outfit changes, full commercial rights."
+                    },
+                    "price": "550",
+                    "priceCurrency": "ZMW"
+                  }
+                ]
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Events & Corporate Conferences",
+                "itemListElement": [
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Standard Event Photography (4 Hours)",
+                      "description": "150+ color corrected images, arrivals, presentations, awards, and guest candids."
+                    },
+                    "price": "3500",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Corporate Conference Full Day Coverage",
+                      "description": "Full day plenary, keynotes, breakouts, same-day press bundle for media release."
+                    },
+                    "price": "5000",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Graduation Photo Package",
+                      "description": "10 meticulously retouched high-resolution photos celebrating academic graduation."
+                    },
+                    "price": "1000",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Aerial Drone Coverage for Events & Celebrations",
+                      "description": "Breathtaking 4K aerial drone landscape, venue and crowd coverage for events in Mazabuka and Zambia."
+                    },
+                    "price": "1200",
+                    "priceCurrency": "ZMW"
+                  }
+                ]
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Cinematic Videography",
+                "itemListElement": [
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Social Media Promo Video (30-60s)",
+                      "description": "Vertical 9:16 or 16:9 format with licensed music, kinetic typography, and fast turnaround."
+                    },
+                    "price": "150",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Music Video Production",
+                      "description": "Single location shoot, performance & B-roll, lip-sync synchronization, 4K export."
+                    },
+                    "price": "500",
+                    "priceCurrency": "ZMW"
+                  },
+                  {
+                    "@type": "Offer",
+                    "itemOffered": {
+                      "@type": "Service",
+                      "name": "Corporate Showcase Video",
+                      "description": "5-10 minute executive production with wireless lapel audio, facility B-roll, and DaVinci color grading."
+                    },
+                    "price": "1500",
+                    "priceCurrency": "ZMW"
+                  }
+                ]
+              }
+            ]
+          },
+          "sameAs": [
+            "https://instagram.com/sallylouiephotography"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sallylouiephotography.com/#website",
+          "url": "https://sallylouiephotography.com",
+          "name": "Sally Louie Photography",
+          "description": "Official website & 2026 pricing for Sally Louie Photography in Mazabuka, Zambia",
+          "publisher": {
+            "@id": "https://sallylouiephotography.com/#organization"
+          },
+          "inLanguage": "en-ZM"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://sallylouiephotography.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Where is Sally Louie Photography located in Zambia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sally Louie Photography is based in Mazabuka, Southern Province, Zambia, and provides full photography and cinematic videography coverage across Mazabuka, Monze, Choma, Livingstone, Lusaka, and all provinces in Zambia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What wedding photography packages are available in Mazabuka for 2026?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sally Louie Photography offers three primary wedding packages: Photos Only at K4,000, Photos & Video Complete Coverage at K5,000 (including cinematic highlight reel and drone footage), and Kitchen Party cultural ceremony coverage at K3,500."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you photograph traditional Zambian ceremonies such as lobola and kitchen parties?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, Sally Louie Photography specializes in traditional Zambian ceremonies, kitchen parties, and lobola rites, capturing authentic cultural attire, family blessings, and heartfelt rituals with deep cultural reverence."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I book a portrait or event session with Sally Louie Photography?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can book directly via WhatsApp (+260 776 839 500 or +260 770 559 279), email at sallylouimuntali@gmail.com, or through the instant quote estimator on this official website."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who leads Sally Louie Photography and Director Zee productions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The studio was founded by Salifyanji Muntali (CEO & Lead Director with 6 years experience) alongside Creative Director Chongo Guevara Zimba ('Director Zee'), specializing in photography, cinematography, and bold visual storytelling."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much is aerial drone coverage for events with Sally Louie Photography?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Aerial drone coverage for events, corporate conferences, and celebrations is available as an add-on for K1,200 (ZMW), delivering 4K aerial shots of the venue, landscape, and guests."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body class="bg-[#0a0a0a] text-[#e2e2e2] antialiased selection:bg-[#c19a6b] selection:text-black">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
